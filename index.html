@@ -1,13 +1,18 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="theme-color" content="#080806">
   <title>Reddy Anna Club</title>
   <style>
-    * { box-sizing: border-box; }
-    html, body {
+    * {
+      box-sizing: border-box;
+    }
+
+    html,
+    body {
       width: 100%;
       height: 100%;
       margin: 0;
@@ -15,6 +20,7 @@
       overflow: hidden;
       background: #050504;
     }
+
     body {
       display: flex;
       justify-content: center;
@@ -41,16 +47,17 @@
       background-repeat: no-repeat;
       box-shadow: none;
     }
+
     .mobile-page::after {
       content: "";
       position: absolute;
       inset: 0;
       z-index: -1;
       pointer-events: none;
-      background: linear-gradient(180deg, rgba(0,0,0,.18), transparent 36%, rgba(0,0,0,.08) 65%, rgba(0,0,0,.28));
+      background: linear-gradient(180deg, rgba(0, 0, 0, .18), transparent 36%, rgba(0, 0, 0, .08) 65%, rgba(0, 0, 0, .28));
     }
 
-    .topbar {
+    /* .topbar {
       position: absolute;
       top: 2.7%;
       left: 7%;
@@ -58,7 +65,8 @@
       display: flex;
       align-items: center;
       gap: 12px;
-    }
+    } */
+
     .club-mark {
       width: clamp(42px, 12vw, 56px);
       aspect-ratio: 1;
@@ -69,7 +77,12 @@
       border-radius: 50%;
       transform: rotate(18deg);
     }
-    .club-mark svg { width: 75%; height: 75%; }
+
+    .club-mark svg {
+      width: 75%;
+      height: 75%;
+    }
+
     .brand-name {
       color: #e2c477;
       font-size: clamp(14px, 4.2vw, 20px);
@@ -79,6 +92,7 @@
       white-space: nowrap;
       text-shadow: 0 2px 5px #000;
     }
+
     .menu {
       width: 28px;
       margin-left: auto;
@@ -87,6 +101,7 @@
       gap: 5px;
       flex: 0 0 auto;
     }
+
     .menu span {
       height: 3px;
       border-radius: 5px;
@@ -94,14 +109,16 @@
     }
 
     .register-wrap {
+      width: 363px !important;
       position: absolute;
       top: 19.1%;
       left: 9.8%;
       width: 80.4%;
       padding: 6px;
-      background: rgba(0,0,0,.88);
-      box-shadow: 0 8px 18px rgba(0,0,0,.5);
+      background: rgba(0, 0, 0, .88);
+      box-shadow: 0 8px 18px rgba(0, 0, 0, .5);
     }
+
     .gold-button {
       width: 100%;
       min-height: clamp(66px, 11vw, 82px);
@@ -120,9 +137,10 @@
       letter-spacing: .2px;
       text-align: center;
       text-decoration: none;
-      text-shadow: 0 1px 0 rgba(255,255,255,.25);
-      box-shadow: inset 0 2px 3px rgba(255,255,255,.7), inset 0 -4px 7px rgba(107,64,0,.3);
+      text-shadow: 0 1px 0 rgba(255, 255, 255, .25);
+      box-shadow: inset 0 2px 3px rgba(255, 255, 255, .7), inset 0 -4px 7px rgba(107, 64, 0, .3);
     }
+
     .globe {
       width: clamp(32px, 9vw, 43px);
       height: auto;
@@ -140,6 +158,7 @@
       letter-spacing: .3px;
       text-shadow: 0 2px 8px #000;
     }
+
     .hero-logo {
       position: absolute;
       top: 55.5%;
@@ -149,8 +168,9 @@
       max-height: 17%;
       object-fit: contain;
       object-position: center;
-      filter: drop-shadow(0 4px 5px rgba(0,0,0,.7));
+      filter: drop-shadow(0 4px 5px rgba(0, 0, 0, .7));
     }
+
     .tagline {
       position: absolute;
       top: 75.2%;
@@ -163,44 +183,67 @@
       white-space: nowrap;
       text-shadow: 0 2px 7px #000;
     }
+
     .whatsapp-wrap {
       position: absolute;
       top: 81.1%;
       left: 9.8%;
       width: 80.4%;
       padding: 6px;
-      background: rgba(0,0,0,.88);
-      box-shadow: 0 8px 18px rgba(0,0,0,.5);
+      background: rgba(0, 0, 0, .88);
+      box-shadow: 0 8px 18px rgba(0, 0, 0, .5);
     }
+
     .whatsapp-button {
       min-height: clamp(76px, 12vw, 90px);
       font-size: clamp(22px, 6.3vw, 34px);
     }
+
     .wa-icon {
       width: clamp(48px, 13vw, 62px);
       height: auto;
       flex: 0 0 auto;
-      filter: drop-shadow(0 2px 2px rgba(0,0,0,.2));
+      filter: drop-shadow(0 2px 2px rgba(0, 0, 0, .2));
     }
+
     @media (max-width: 430px) {
-      html, body {
+
+      html,
+      body {
         width: 100%;
         height: 100%;
         overflow: hidden;
       }
+
       .mobile-page {
         width: 100vw;
         max-width: none;
         height: 100vh;
         height: 100dvh;
       }
-      .topbar { gap: 8px; }
-      .brand-name { font-size: clamp(13px, 4.2vw, 20px); }
-      .menu { width: 26px; }
-      .tagline { font-size: clamp(15px, 4.8vw, 24px); }
+
+      .topbar {
+        gap: 8px;
+      }
+
+      .brand-name {
+        font-size: clamp(13px, 4.2vw, 20px);
+      }
+
+      .menu {
+        width: 26px;
+      }
+
+      .tagline {
+        font-size: clamp(15px, 4.8vw, 24px);
+      }
     }
+
     @media (min-width: 431px) {
-      body { justify-content: center; }
+      body {
+        justify-content: center;
+      }
+
       .mobile-page {
         width: 100%;
         max-width: 430px;
@@ -208,16 +251,17 @@
         height: 100dvh;
       }
     }
-
   </style>
 </head>
+
 <body>
   <main class="mobile-page">
     <header class="topbar">
       <div class="club-mark" aria-hidden="true">
         <svg viewBox="0 0 48 48" fill="none">
-          <path d="M24 3v42M17 4l-2 40M31 4l2 40M10 9l28 30M8 18l25 25M14 5l-5 7M34 5l5 7" stroke="#e5ca82" stroke-width="2.2" stroke-linecap="round"/>
-          <path d="M5 24h38M8 15h32M8 33h32" stroke="#e5ca82" stroke-width="1.8"/>
+          <path d="M24 3v42M17 4l-2 40M31 4l2 40M10 9l28 30M8 18l25 25M14 5l-5 7M34 5l5 7" stroke="#e5ca82"
+            stroke-width="2.2" stroke-linecap="round" />
+          <path d="M5 24h38M8 15h32M8 33h32" stroke="#e5ca82" stroke-width="1.8" />
         </svg>
       </div>
       <div class="brand-name">REDDY ANNA CLUB</div>
@@ -227,8 +271,9 @@
     <div class="register-wrap">
       <a class="gold-button" href="#" aria-label="Auto register ID">
         <svg class="globe" viewBox="0 0 48 48" fill="none" aria-hidden="true">
-          <circle cx="24" cy="24" r="21" stroke="#050400" stroke-width="2.7"/>
-          <path d="M3.5 24h41M24 3c7 6 10 13 10 21S31 39 24 45M24 3C17 9 14 16 14 24s3 15 10 21M8 12h32M8 36h32" stroke="#050400" stroke-width="2.3"/>
+          <circle cx="24" cy="24" r="21" stroke="#050400" stroke-width="2.7" />
+          <path d="M3.5 24h41M24 3c7 6 10 13 10 21S31 39 24 45M24 3C17 9 14 16 14 24s3 15 10 21M8 12h32M8 36h32"
+            stroke="#050400" stroke-width="2.3" />
         </svg>
         <span>AUTO REGISTER !D</span>
       </a>
@@ -239,15 +284,19 @@
     <p class="tagline">Experience the Spirit of Cricket.</p>
 
     <div class="whatsapp-wrap">
-      <a class="gold-button whatsapp-button" href="https://wa.me/91XXXXXXXXXX" target="_blank" rel="noopener" aria-label="Get ID now on WhatsApp">
+      <a class="gold-button whatsapp-button" href="https://wa.me/91XXXXXXXXXX" target="_blank" rel="noopener"
+        aria-label="Get ID now on WhatsApp">
         <svg class="wa-icon" viewBox="0 0 64 64" aria-hidden="true">
-          <circle cx="32" cy="30" r="28" fill="#fff"/>
-          <path d="M13 51l3-10a24 24 0 1 1 9 9l-12 1z" fill="#16c653"/>
-          <path d="M24 18c-2-1-4 0-5 2-2 3-1 8 3 13 4 6 10 10 15 11 4 1 8-1 9-4 1-2 1-3-1-4l-6-3c-1-1-2 0-3 1l-2 2c-3-1-7-5-8-8l2-2c1-1 1-2 0-3l-3-5z" fill="#fff"/>
+          <circle cx="32" cy="30" r="28" fill="#fff" />
+          <path d="M13 51l3-10a24 24 0 1 1 9 9l-12 1z" fill="#16c653" />
+          <path
+            d="M24 18c-2-1-4 0-5 2-2 3-1 8 3 13 4 6 10 10 15 11 4 1 8-1 9-4 1-2 1-3-1-4l-6-3c-1-1-2 0-3 1l-2 2c-3-1-7-5-8-8l2-2c1-1 1-2 0-3l-3-5z"
+            fill="#fff" />
         </svg>
         <span>GET !D NOW</span>
       </a>
     </div>
   </main>
 </body>
+
 </html>
